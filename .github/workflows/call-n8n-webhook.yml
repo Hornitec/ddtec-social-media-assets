@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: Call n8n webhook
         run: |
-          curl -sS -X POST "https://n8n-production-6fcda6cd.up.railway.app/webhook/0e1a16e6-05fa-4691-96eb-9ee1ff2b5a08" \
+          curl -sS -X POST "https://n8n-production-6fcda6cd.up.railway.app/webhook/5d1d77ea-e169-44f5-8346-580787b671ae" \
             -H "Content-Type: application/json" \
             -H "x-webhook-secret: ${{ secrets.N8N_WEBHOOK_SECRET }}" \
             -d "$(jq -n --arg prompt "${{ github.event.inputs.prompt }}" --arg path "${{ github.event.inputs.path }}" '{prompt: $prompt, path: $path}')"
